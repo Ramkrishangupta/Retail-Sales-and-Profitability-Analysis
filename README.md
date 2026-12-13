@@ -6,10 +6,11 @@ End-to-end retail sales and profitability analysis using SQL and Power BI.
 An end-to-end data analytics project focused on analyzing retail sales, profitability, product performance, customer behavior, discount impact, and regional performance using SQL and Power BI.
 
 ## Tools & Technologies
-- SQL (MySQL)
-- Power BI
-- Power Query
-- DAX
+
+- **Microsoft Excel:** Initial dataset inspection and data exploration.
+- **Power Query Editor:** Data cleaning, data type correction, date conversion using locale, and row filtering.
+- **MySQL:** SQL-based business analysis, KPI calculations, aggregations, subqueries, CTEs, and window functions.
+- **Power BI:** Data modeling, DAX measures, interactive dashboards, and business visualization.
 
 ## Business Objectives
 - Analyze overall sales and profitability.
