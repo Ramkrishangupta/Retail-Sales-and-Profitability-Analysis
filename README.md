@@ -1,10 +1,8 @@
 # Retail-Sales-and-Profitability-Analysis
-End-to-end retail sales and profitability analysis using SQL and Power BI.
-# Retail Sales & Profitability Analysis
+End-to-end retail sales and profitability analysis using Excel, SQL and Power BI.
 
 ## Project Overview
-An end-to-end data analytics project focused on analyzing retail sales, profitability, product performance, customer behavior, discount impact, and regional performance using SQL and Power BI.
-
+An end-to-end data analytics project focused on analyzing retail sales, profitability, product performance, customer behavior, discount impact, and regional performance using Excel, SQL, and Power BI. The project covers data cleaning and preprocessing, SQL-based business analysis, and interactive dashboard development to generate actionable business insights.
 ## Tools & Technologies
 
 - **Microsoft Excel:** Initial dataset inspection and data exploration.
@@ -49,6 +47,10 @@ An end-to-end data analytics project focused on analyzing retail sales, profitab
 ## Project Files
 - SQL Analysis – Complete SQL queries and business findings.
 - Power BI Dashboard – Interactive dashboard for business analysis.
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](Retail_Dashboard.png)
 
 ## Note
 The analysis identifies business patterns and associations. It does not establish causation.
